@@ -1,0 +1,39 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_18_2)">
+<path d="M43 19V29M57 19V29M71 19V29M85 19V29" stroke-width="6" stroke-linecap="round" stroke="url(#paint0_linear_18_2)"/>
+<path d="M43 99V109M57 99V109M71 99V109M85 99V109" stroke-width="6" stroke-linecap="round" stroke="url(#paint1_linear_18_2)"/>
+<path d="M19 43H29M19 57H29M19 71H29M19 85H29" stroke-width="6" stroke-linecap="round" stroke="url(#paint2_linear_18_2)"/>
+<path d="M99 43H109M99 57H109M99 71H109M99 85H109" stroke-width="6" stroke-linecap="round" stroke="url(#paint3_linear_18_2)"/>
+<path d="M39 29H89C94.5228 29 99 33.4772 99 39V89C99 94.5228 94.5228 99 89 99H39C33.4772 99 29 94.5228 29 89V39C29 33.4772 33.4772 29 39 29Z" stroke-width="6" stroke="url(#paint4_linear_18_2)"/>
+<path d="M77 46H51C48.2386 46 46 48.2386 46 51V77C46 79.7614 48.2386 82 51 82H77C79.7614 82 82 79.7614 82 77V51C82 48.2386 79.7614 46 77 46Z" fill="url(#paint5_linear_18_2)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_18_2" x1="64" y1="16" x2="64" y2="112" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CDFA64"/>
+<stop offset="1" stop-color="#648C1C"/>
+</linearGradient>
+<linearGradient id="paint1_linear_18_2" x1="64" y1="16" x2="64" y2="112" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CDFA64"/>
+<stop offset="1" stop-color="#648C1C"/>
+</linearGradient>
+<linearGradient id="paint2_linear_18_2" x1="64" y1="16" x2="64" y2="112" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CDFA64"/>
+<stop offset="1" stop-color="#648C1C"/>
+</linearGradient>
+<linearGradient id="paint3_linear_18_2" x1="64" y1="16" x2="64" y2="112" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CDFA64"/>
+<stop offset="1" stop-color="#648C1C"/>
+</linearGradient>
+<linearGradient id="paint4_linear_18_2" x1="64" y1="16" x2="64" y2="112" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CDFA64"/>
+<stop offset="1" stop-color="#648C1C"/>
+</linearGradient>
+<linearGradient id="paint5_linear_18_2" x1="64" y1="16" x2="64" y2="112" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CDFA64"/>
+<stop offset="1" stop-color="#648C1C"/>
+</linearGradient>
+<clipPath id="clip0_18_2">
+<rect width="128" height="128" fill="white"/>
+</clipPath>
+</defs>
+</svg>
